@@ -1,6 +1,8 @@
 # Space Shooter Game 🚀
 
 Yo, welcome to my Space Shooter project! I'm super stoked about this one — I made all the assets myself, and the code is inspired by an awesome YouTube tutorial from Clear Code. It's a classic 2D space shooter built with Pygame, where you control a spaceship, dodge meteors, and blast them with lasers. Let’s dive into what this game’s all about!
+<img width="1292" height="957" alt="image" src="https://github.com/user-attachments/assets/343db0c7-920f-4a49-b679-4322bbbd9847" />
+
 
 ## How It Works
 
